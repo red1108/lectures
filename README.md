@@ -6,6 +6,7 @@ Lecture and research presentations authored with Beamer, Manim, and Slidev.
 | --- | --- | --- |
 | Quantum algorithms course | `Quantum-algorithms-QISCA/` | Beamer and Manim |
 | Pebbling computations | [`pebble/`](pebble/) | Slidev with Bricks |
+| QST seminar: Pebble Game and Recent AI Discoveries | [`qst-seminar/`](qst-seminar/) | Slidev with Bricks |
 
 Authoring guidance starts in [`AGENTS.md`](AGENTS.md). Shared presentation
 principles are in [`phillosophy.md`](phillosophy.md), with implementation guidance
